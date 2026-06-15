@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hisab-Kitab & Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-container" class="card">
+        <h2>📱 Phone Login</h2>
+        <p>Apna 10-digit mobile number daalein</p>
+        <form id="login-form">
+            <input type="tel" id="phone-number" placeholder="Eg: 98765xxxxx" pattern="[0-9]{10}" required>
+            <button type="submit">Login / Enter</button>
+        </form>
+    </div>
+
+    <div id="dashboard" class="hidden">
+        <header>
+            <h3>Welcome, <span id="user-display"></span> 👋</h3>
+            <button id="logout-btn">Logout</button>
+        </header>
+
+        <div class="main-content">
+            <div class="card section">
+                <h3>💸 Hisab-Kitab (Expense Tracker)</h3>
+                <form id="expense-form">
+                    <input type="text" id="expense-title" placeholder="Kahan kharch hua? (e.g., Room Rent, Gym)" required>
+                    <input type="number" id="expense-amount" placeholder="Amount (₹)" required>
+                    <button type="submit">Add Entry</button>
+                </form>
+                <ul id="expense-list"></ul>
+                <div class="total">Total Kharch: ₹<span id="total-amount">0</span></div>
+            </div>
+
+            <div class="card section">
+                <h3>📝 Mere Notes</h3>
+                <form id="note-form">
+                    <input type="text" id="note-title" placeholder="Note ka Title" required>
+                    <textarea id="note-content" placeholder="Kuch important likhein..." rows="4" required></textarea>
+                    <button type="submit">Save Note</button>
+                </form>
+                <div id="notes-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
